@@ -1,0 +1,11 @@
+{
+  "apiUrl": "http://127.0.0.1:9090",
+  "secret": "",
+  "proxyHost": "127.0.0.1",
+  "proxyPort": 7890,
+  "probePorts": [7890, 7891, 7897, 1080, 10808, 10809, 2080, 10810, 6152],
+  "delayTestUrl": "https://www.gstatic.com/generate_204",
+  "speedTestUrl": "https://speed.cloudflare.com/__down?bytes=10485760",
+  "traceUrl": "https://www.cloudflare.com/cdn-cgi/trace",
+  "timeoutMs": 15000
+}

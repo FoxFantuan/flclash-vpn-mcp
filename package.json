@@ -1,0 +1,31 @@
+{
+  "name": "flclash-vpn-mcp",
+  "version": "1.1.0",
+  "description": "MCP server that exposes local FlClash (mihomo) proxy to AI agents: diagnose proxy status, compare direct vs proxy speed, and return ready-to-paste proxy env prefixes for curl/git/pip/npm.",
+  "main": "index.js",
+  "bin": {
+    "flclash-vpn-mcp": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "selftest": "node selftest.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "flclash",
+    "mihomo",
+    "clash",
+    "proxy",
+    "vpn",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "config.example.json"
+  ]
+}
